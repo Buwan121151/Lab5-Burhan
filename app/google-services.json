@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "907057466903",
+    "project_id": "lab5-burhan",
+    "storage_bucket": "lab5-burhan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:907057466903:android:b72065940c52d4dab95652",
+        "android_client_info": {
+          "package_name": "com.example.lab5_burhan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgUCUxGVWlecsDgtxONx370dlD1BQLAU0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
